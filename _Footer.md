@@ -1,1 +1,0 @@
-[[images/edit-whitelist.png]]
