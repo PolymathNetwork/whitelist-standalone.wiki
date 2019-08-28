@@ -1,1 +1,1 @@
-Welcome to the white-label wiki!
+Welcome to the wiki for the whitelist feature reference implementation!
