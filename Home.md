@@ -3,7 +3,7 @@
 This is a simple app that showcases how to integrate with Polymath protocol. Upon completion, the app should enable users to:
 - Establish a connection to Polymath protocol.
 - Fetch SecurityTokens that belongs to the current user.
-- Load and edit token holders whitelist.
+- Load, add, update and remove token holders.
 
 
 # Prerequisites 
@@ -23,10 +23,3 @@ Using a dapp usually requires an Ethereum account. That account signs transactio
 - Follow initialization steps in order to create your account.
 - In this guide, we're going to interact with Polymath contract on Kovan network. Make sure to obtain some Kovan ETH beforehand. 1 KETH should be quite sufficient.
 
----
-
-# Design and architecture
-
-- React (component, actions, reducers)
-- SDK
-- Ant design
