@@ -23,3 +23,8 @@ Using a dapp usually requires an Ethereum account. That account signs transactio
 - Follow initialization steps in order to create your account.
 - In this guide, we're going to interact with Polymath contract on Kovan network. Make sure to obtain some Kovan ETH beforehand. 1 KETH should be quite sufficient.
 
+# Resources
+
+- The whole purpose of this app is to facilitate managing the General Transfer Manager module. Despite that the SDK abstracts the interactions with that module, understanding how to it works behind the scenes won't harm. Please see https://paper.dropbox.com/doc/General-Transfer-Manager--Aj1ECragYUNV9NWLvjjTjmOCAg-zrYer8XyPzdzSvIimAalI.
+- For a high-level overview of Polymath modules: https://blog.polymath.network/modules-for-polymath-powered-st20-security-tokens-f11596a83234. 
+- We're using Ant Design because its components look decent out of the box. But feel free to use your own. For more information about Ant Design please please checkout their website https://ant.design.
